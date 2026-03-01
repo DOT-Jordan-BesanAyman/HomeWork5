@@ -1,0 +1,58 @@
+.container {
+  display: flex;
+  flex-direction: column;
+}
+.container .container-div1 {
+  text-align: center;
+}
+
+.card {
+  background-color: white;
+  width: 230px;
+  height: 400px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(59, 59, 59, 0.05);
+  border-top: 2px solid orange;
+}
+
+.cards {
+  display: flex;
+  justify-content: space-around;
+}
+
+.icon {
+  border-bottom: 2px solid orange;
+  padding: 2px;
+}
+
+.container2 {
+  display: flex;
+  justify-content: space-around;
+}
+
+.container2_div {
+  width: 200px;
+  height: 100px;
+}
+.container2_div .h1 {
+  border-bottom: 3px solid rgb(193, 126, 26);
+  font-size: x-large;
+  width: 200px;
+}
+
+.img1 {
+  width: 250px;
+  height: 150px;
+}
+
+input[type=submit] {
+  display: block;
+  margin-top: 15px;
+  padding: 3px;
+  font-size: large;
+  border-radius: 4px;
+  background-color: black;
+  color: orange;
+}
+
+/*# sourceMappingURL=hw5.css.map */

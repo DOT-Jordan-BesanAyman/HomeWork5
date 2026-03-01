@@ -1,0 +1,11 @@
+@use'../abstracts/variables'as*;
+    .card{
+        background-color:white;
+        width: 230px;
+        height: 400px;
+        text-align: center;
+        box-shadow: 0 4px 12px rgba(59, 59, 59, 0.05); 
+        border-top:2px solid $border_color;
+      
+       
+    }

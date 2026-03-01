@@ -1,0 +1,10 @@
+@use'../abstracts/variables'as *;
+input[type=submit]
+{   display: block;
+    margin-top: 15px;
+    padding: 3px;
+    font-size: large;
+    border-radius: 4px;
+    background-color: black;
+    color: $border_color  ;
+}
